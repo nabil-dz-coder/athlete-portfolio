@@ -173,13 +173,13 @@ export default function HomePage() {
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a
-              href="reguiguiyoucef90@gmail.com"
+              href="mailto:reguiguiyoucef90@gmail.com"
               className="inline-flex items-center rounded-full px-6 py-3 bg-[#FFED00] text-black font-bold hover:brightness-95 transition"
             >
               Send Email
             </a>
             <a
-              href="#"
+              href="https://www.instagram.com/reguigui_youcef1/"
               className="inline-flex items-center rounded-full px-6 py-3 border border-neutral-300 hover:border-neutral-900 hover:text-neutral-900 transition"
             >
               Instagram
